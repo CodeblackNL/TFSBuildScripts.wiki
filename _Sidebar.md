@@ -7,6 +7,7 @@
 ## Workflows
 
 * [[Default workflow]]
+* [[Default-workflow-scripts]]
 
 ## Scripts
 
