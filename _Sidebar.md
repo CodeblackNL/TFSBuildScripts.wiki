@@ -7,3 +7,11 @@
 ## Workflows
 
 * [[Default workflow]]
+
+## Scripts
+
+* [[PreBuild script]]
+
+## Functions
+
+* [[Update-Version]]
