@@ -4,7 +4,7 @@ This project provides PowerShell scripts that can be used to extend TFS Build Wo
 To learn the background of this project, read the [[Introduction]]. To learn how to get started with the scripts, read the [[Installation]] instructions.
 
 ## Status
-I just started this project here on GitHub, how's that for status :-). I've already added the first function (Update-Version) and build-script (PreBuild); and also started on the documentation.
+I just started this project here on GitHub, how's that for status :-). I've already added the first function ([[Update-Version]]) and build-script ([[PreBuild|PreBuild script]]); and also started on the documentation.
 
 ## Changelog
 1.0.0
