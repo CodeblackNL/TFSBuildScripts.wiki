@@ -17,24 +17,24 @@ Adding the scripts to a central location saves you from adding the scripts to ea
 ### Add scripts to a solution
 To add the scripts to a solution, you add them into a solution-folder, as shown in the image below. I recommend you use a physical folder with the same name as the solution-folder. The name itself is not important. 
 
-![Add scripts to solution](images\AddToSolution.png)
+![Add scripts to solution](https://github.com/CodeblackNL/TFSBuildScripts/wiki/images/AddToSolution.png)
 
 Alternatively, you can add them to a specific project.
 
 ### Add scripts to central location
 I usually create a team-project in each team-project collection, that will hold custom assemblies (e.g. xUnit.NET, NUnit) and reusable scripts. This is the perfect location for the build-scripts, as shown in the following image.
 
-![Add scripts to central location](images\AddToCentralLocation.png)
+![Add scripts to central location](https://github.com/CodeblackNL/TFSBuildScripts/wiki/images/AddToCentralLocation.png)
 
 ## Make scripts available in a build-definition
 The build agent needs the scripts to be in the workspace of the build-definition, so you need to make sure the scripts are part of that workspace.
 
 If you've added the scripts to the solution, you most likely don't need to do anything. As long as you have the solution root-folder as part of the workspace, and not explicitly exclude the folder containing the scripts, the scripts will be available.
 
-![Workspace with scripts in solution](images\WorkspaceSolution.png)
+![Workspace with scripts in solution](https://github.com/CodeblackNL/TFSBuildScripts/wiki/images/WorkspaceSolution.png)
 
 When the scripts are available through a central location in source-control, you need to add that location to the workspace of each build-definition.
 
-![Workspace with scripts in central location](images\WorkspaceCentralLocation.png)
+![Workspace with scripts in central location](https://github.com/CodeblackNL/TFSBuildScripts/wiki/images/WorkspaceCentralLocation.png)
 
 Now you're ready to use the scripts.
