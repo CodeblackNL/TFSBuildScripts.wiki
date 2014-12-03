@@ -4,7 +4,7 @@ This project provides PowerShell scripts that can be used to extend TFS Build Wo
 To learn the background of this project, read the [[Introduction]]. To learn how to get started with the scripts, read the [[Installation]] instructions.
 
 ## Status
-I just started this project here on GitHub, how's that for status :-). I've already added the first function ([[Update-Version]]) and build-script ([[PreBuild|PreBuild script]]); and also started on the documentation.
+I just started this project here on GitHub, how's that for status :-). I've already added the first function ([[Update-Version]]) and build-script ([[PreBuild|PreBuild script]]); and the [[NuGet package]] is available (although still prerelease at this moment).
 
 ## Roadmap
 I already have a lot of the scripts and functions working, but it's all still a bit R&D-ish. I will bring in each function and script, one at a time, with documentation and unit tests.
@@ -16,7 +16,8 @@ Here's the short version of the backlog:
 * ~~Add Update-Version function; to update version-attributes in the code before building~~
 * ~~Add PreBuild script; to be executed during the pre-build phase of the build-process (calls Update-Version)~~
 * ~~Add documentation for installation~~
-* Add NuGet (& Chocolatey) package(s)
+* ~~Add NuGet package~~
+* Add Chocolatey package; just as an easy way to get (& update) the scripts without a solution
 * Add Invoke-SonarRunner; to run sonar-analysis (see [SonarQube](http://www.sonarqube.org/))
 * Add PostBuild script; to be executed during the post-build phase of the build-process (calls Invoke-SonarRunner)
 * Add Package-NuGetPackages; to create NuGet (or Chocolatey) packages
