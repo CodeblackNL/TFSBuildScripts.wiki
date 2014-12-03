@@ -6,15 +6,10 @@ To learn the background of this project, read the [[Introduction]]. To learn how
 ## Status
 I just started this project here on GitHub, how's that for status :-). I've already added the first function ([[Update-Version]]) and build-script ([[PreBuild|PreBuild script]]); and also started on the documentation.
 
-## Changelog
-1.0.0
-
-* Added Update-Version function; to update version-attributes in the code before building
-* Added PreBuild script; to be executed during the pre-build phase of the build-process (calls Update-Version)
-* Added installation instructions
-
 ## Roadmap
 I already have a lot of the scripts and functions working, but it's all still a bit R&D-ish. I will bring in each function and script, one at a time, with documentation and unit tests.
+
+Check the [[changelog|Changelog]] to see what's already available.
 
 Here's the short version of the backlog:
 
