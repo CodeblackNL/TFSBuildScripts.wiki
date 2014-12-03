@@ -2,6 +2,7 @@
 
 * [[Home]]
 * [[Introduction]]
+* [[Changelog]]
 * [[Installation]]
 
 ## Workflows
