@@ -4,6 +4,7 @@
 * [[Introduction]]
 * [[Changelog]]
 * [[Installation]]
+* [[NuGet package]]
 
 ## Workflows
 
