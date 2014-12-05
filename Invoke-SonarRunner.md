@@ -15,7 +15,7 @@ Specifies the root-directory containing the source-files.
 Specifies the directory containing the SonarRunner binaries. Default is 'C:\sonar\bin'.
 
 ### SonarPropertiesFileName
-Specifies the name of the sonar-properties file. Default is 'sonar-project.properties'.
+Specifies the name of the sonar-properties file. Default is 'sonar-project.properties'. This file-name should be relative to the sources-directory on the build-agent, as specified by the $(SourceDir) in the workspace of the build-definition.
 
 ### WhatIf
 Specifies that no changes should be made.
