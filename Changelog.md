@@ -1,5 +1,9 @@
-####1.0.0
+####1.1.0
+* Add Invoke-SonarRunner; to run sonar-analysis (see [SonarQube](http://www.sonarqube.org/))
+* Add Remove-BOM; to remove the BOM (Byte Order Mark) from source-files, which is required for some of the tools used by the sonar-runner
+* Add PostBuild script; to be executed during the post-build phase of the build-process (calls Remove-BOM and Invoke-SonarRunner)
 
+####1.0.0
 * Added Update-Version function; to update version-attributes in the code before building
 * Added PreBuild script; to be executed during the pre-build phase of the build-process (calls Update-Version)
 * Added installation instructions
