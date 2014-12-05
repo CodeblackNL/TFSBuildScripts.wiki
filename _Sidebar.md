@@ -14,7 +14,10 @@
 ## Scripts
 
 * [[PreBuild script]]
+* [[PostBuild script]]
 
 ## Functions
 
 * [[Update-Version]]
+* [[Invoke-SonarRunner]]
+* [[Remove-BOM]]
