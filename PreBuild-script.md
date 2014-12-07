@@ -28,6 +28,10 @@ Depending on the provided version (either through the Version or BuildNumber par
 Specifies the version, or pattern, for the assembly-informational-version.
 Depending on the provided version (either through the Version or BuildNumber parameters) the default is '#.#.#.#' (.NET) or '#.#.###' (SemVer). May also contain symbols as described for the Version parameter.
 
+### PackageVersionPattern
+Specifies the version, or pattern, for the nuget-packages.
+Depending on the provided version (either through the Version or BuildNumber parameters) the default is '#.#.#.#' (.NET) or '#.#.###' (SemVer).
+
 ### Disabled
 Specifies that no changes should be made.
 
