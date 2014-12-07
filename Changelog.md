@@ -1,3 +1,6 @@
+####1.2.0
+* Add package-versioning (nuspec) to Update-Version
+
 ####1.1.0
 * Add Invoke-SonarRunner; to run sonar-analysis (see [SonarQube](http://www.sonarqube.org/))
 * Add Remove-BOM; to remove the BOM (Byte Order Mark) from source-files, which is required for some of the tools used by the sonar-runner
