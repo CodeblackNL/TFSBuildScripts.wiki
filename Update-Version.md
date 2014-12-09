@@ -67,7 +67,7 @@ Depending on the provided version (either through the Version or BuildNumber par
 
 ### PackageVersionPattern
 Specifies the version, or pattern, for the nuget-packages.
-Depending on the provided version (either through the Version or BuildNumber parameters) the default is '#.#.#.#' (.NET) or '#.#.###' (SemVer).
+Depending on the provided version (either through the Version or BuildNumber parameters) the default is '#.#.#.#' (.NET) or '#.#.##' (SemVer).
 
 ### WhatIf
 Specifies that no changes should be made.
