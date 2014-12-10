@@ -14,7 +14,7 @@ The image below shows an example of an explicitly provided version and patterns 
 Specifies the pattern to use for finding source-files containing the version-attributes. Default is "AssemblyInfo.*".
 
 ### Version
-Specifies the version to use. May contain the following tokens :'YYYY', 'YY', 'M', 'MM', 'D'. 'DD', 'J', 'B' and 'BB'.
+Specifies the version to use. May contain the following (uppercase!) tokens :'YYYY', 'YY', 'M', 'MM', 'D'. 'DD', 'J', 'B' and 'BB'.
 
 ### AssemblyVersionPattern
 Specifies the version, or pattern, for the assembly-version.
@@ -27,6 +27,10 @@ Depending on the provided version (either through the Version or BuildNumber par
 ### ProductVersionPattern
 Specifies the version, or pattern, for the assembly-informational-version.
 Depending on the provided version (either through the Version or BuildNumber parameters) the default is '#.#.#.#' (.NET) or '#.#.###' (SemVer). May also contain symbols as described for the Version parameter.
+
+### PackageVersionPattern
+Specifies the version, or pattern, for the nuget-packages.
+Depending on the provided version (either through the Version or BuildNumber parameters) the default is '#.#.#.#' (.NET) or '#.#.##' (SemVer).
 
 ### Disabled
 Specifies that no changes should be made.
