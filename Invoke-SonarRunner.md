@@ -1,3 +1,5 @@
+## Invoke-SonarRunner
+
 Runs a sonar analysis (see [SonarQube](http://www.sonarqube.org/)).
 
 It runs the 'sonar-runner.bat' batch-file in the directory specified by the SonarRunnerBinDirectory-parameter, which is available when the sonar-runner is installed. By default, it uses the 'sonar-project.properties' file in the directory specified by the SourcesDirectory-parameter.
