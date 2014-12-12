@@ -16,6 +16,7 @@
 
 * [[PreBuild script]]
 * [[PostBuild script]]
+* [[PostTest script]]
 
 ## Functions
 
