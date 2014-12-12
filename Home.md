@@ -4,9 +4,9 @@ This project provides PowerShell scripts that can be used to extend TFS Build Wo
 To learn the background of this project, read the [[Introduction]]. To learn how to get started with the scripts, read the [[Installation]] instructions.
 
 ## Status
-I just started this project here on GitHub, how's that for status :-).
+The [[Update-Version]] and [[Invoke-SonarRunner]] functions are done, as well as the [[PreBuild|PreBuild script]] and [[PostBuild|PostBuild script]] build-scripts. Also, the [[NuGet package]] is available.
 
-I've already added the first functions ([[Update-Version]] and [[Invoke-SonarRunner]]) and build-scripts ([[PreBuild|PreBuild script]] and [[PostBuild|PostBuild script]]); and the [[NuGet package]] is available.
+I just added the [[New-NuGetPackage]] and [[Push-NuGetPackage]] functions and the [[PostTest|PostTest script]] build-script. This is available in the latest preview version of the [[NuGet package]].
 
 ## Roadmap
 I already have a lot of the scripts and functions working, but it's all still a bit R&D-ish. I will bring in each function and script, one at a time, with documentation and unit tests.
