@@ -21,8 +21,8 @@ Here's the short version of the backlog:
 * ~~Add NuGet package~~
 * ~~Add Invoke-SonarRunner; to run sonar-analysis (see [SonarQube](http://www.sonarqube.org/))~~
 * ~~Add PostBuild script; to be executed during the post-build phase of the build-process (calls Invoke-SonarRunner)~~
-* Add New-NuGetPackages; to create NuGet (or Chocolatey) packages
-* Add Push-NuGetPackages; to publish NuGet (or Chocolatey) packages
+* ~~Add New-NuGetPackages; to create NuGet (or Chocolatey) packages~~
+* ~~Add Push-NuGetPackages; to publish NuGet (or Chocolatey) packages~~
 * Add custom build-workflows (based on TFS 2013 default workflows and for both TFVC and Git) with an option to specify a PowerShell script to be run when the build-agent is done
 * Add PostExecution script; to be executed when the build-agent is done (calls New-NuGetPackages & Push-NuGetPackages)
 * Add Chocolatey package; just as an easy way to get (& update) the scripts without a solution
