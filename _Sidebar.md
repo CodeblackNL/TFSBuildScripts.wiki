@@ -22,3 +22,4 @@
 * [[Update-Version]]
 * [[Invoke-SonarRunner]]
 * [[Remove-BOM]]
+* [[Get Build]]
