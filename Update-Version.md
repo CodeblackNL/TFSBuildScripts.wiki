@@ -1,3 +1,5 @@
+## Update-Version
+
 Updates the version-attributes in source-code and nuspec-files. It supports the AssemblyVersionAttribute (which results in the assembly-version), AssemblyFileVersionAttribute (which results in the file-version) and the AssemblyInformationalAttribute (which results in the product-version).
 
 This function first determines the base-version to use. This version may be specified using the Version-parameter. If it is not specified, the version is taken from the build-number. The version may be specified in a .Net (0.0.0.0) or [SemVer](http://semver.org) format.
