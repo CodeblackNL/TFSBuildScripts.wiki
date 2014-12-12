@@ -22,4 +22,5 @@
 * [[Update-Version]]
 * [[Invoke-SonarRunner]]
 * [[Remove-BOM]]
-* [[Get Build]]
+* [[Get-Build]]
+* [[New-NuGetPackage]]
