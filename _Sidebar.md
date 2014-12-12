@@ -24,3 +24,4 @@
 * [[Remove-BOM]]
 * [[Get-Build]]
 * [[New-NuGetPackage]]
+* [[Push-NuGetPackage]]
