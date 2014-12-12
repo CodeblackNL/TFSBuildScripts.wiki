@@ -5,6 +5,8 @@ Select this script as the 'Post-test script path' process parameter. It is in th
 The parameters for the script are provided as the 'Post-test script arguments' process parameter. See the description of the [[New-NuGetPackage]] and [[Push-NuGetPackage]] functions to see what parameters are available. Especially check the description of the [[New-NuGetPackage]] function to learn how to specify the base-path for the files in the nuspec-file and how to use a pre-package script.
 The SourcesDirectory and BinariesDirectory parameters for the [[New-NuGetPackage]] function, and the DropDirectory parameter for both functions are provided by this script and taken from the build-environment; it cannot be provided to this script. The other parameters are passed to the [[New-NuGetPackage]] and [[Push-NuGetPackage]] functions as appropriate.
 
+Packages are only created and pushed when the compilation- and test-status of the build is 'Succeeded'. To actually push any packages, you need to specify the Source- and Push-parameters.
+
 The image below shows an example of explicitly provided parameters. (This is a build-definition for a Git-repository.) Note that the BasePath-parameter specifies a pre-packaging folder, so a pre-package script should be provided for each nuspec-file.
 
 ![PostTest-script in build-definition](https://github.com/CodeblackNL/TFSBuildScripts/wiki/images/ProcessTestAdvancedPost.png)
