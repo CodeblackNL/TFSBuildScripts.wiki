@@ -1,3 +1,7 @@
+#### 1.3.0
+* Add New-NuGetPackages; to create NuGet (or Chocolatey) packages
+* Add Push-NuGetPackages; to publish NuGet (or Chocolatey) packages
+
 #### 1.2.1
 * Fixed package versioning; NuGet does not fully support SemVer
 
