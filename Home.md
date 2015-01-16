@@ -23,8 +23,8 @@ Here's the short version of the backlog:
 * ~~Add PostBuild script; to be executed during the post-build phase of the build-process (calls Invoke-SonarRunner)~~
 * ~~Add New-NuGetPackages; to create NuGet (or Chocolatey) packages~~
 * ~~Add Push-NuGetPackages; to publish NuGet (or Chocolatey) packages~~
+* Add Invoke-Release; to trigger a release in Release Management
 * Add custom build-workflows (based on TFS 2013 default workflows and for both TFVC and Git) with an option to specify a PowerShell script to be run when the build-agent is done
-* Add PostExecution script; to be executed when the build-agent is done (calls New-NuGetPackages & Push-NuGetPackages)
-* Add Chocolatey package; just as an easy way to get (& update) the scripts without a solution
+* Add PostExecution script; to be executed when the build-agent is done (calls New-NuGetPackages & Push-NuGetPackages), which is needed when creating [symbol packages](http://docs.nuget.org/docs/creating-packages/creating-and-publishing-a-symbol-package)
 
 If there's anything else you'd like or need, let me know by creating an issue. 
