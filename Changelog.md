@@ -1,3 +1,6 @@
+#### 1.3.1
+* Fix Update-Version: allow an explicit version to use symbols and reference the version in the build-number
+
 #### 1.3.0
 * Add New-NuGetPackages; to create NuGet (or Chocolatey) packages
 * Add Push-NuGetPackages; to publish NuGet (or Chocolatey) packages
