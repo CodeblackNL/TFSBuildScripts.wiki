@@ -6,7 +6,9 @@ To learn the background of this project, read the [[Introduction]]. To learn how
 ## Status
 The [[Update-Version]] and [[Invoke-SonarRunner]] functions are done, as well as the [[PreBuild|PreBuild script]] and [[PostBuild|PostBuild script]] build-scripts. Also, the [[NuGet package]] is available.
 
-I just added the [[New-NuGetPackage]] and [[Push-NuGetPackage]] functions and the [[PostTest|PostTest script]] build-script. This is available in the latest preview version of the [[NuGet package]].
+I also added the [[New-NuGetPackage]] and [[Push-NuGetPackage]] functions and the [[PostTest|PostTest script]] build-script. This is available in the latest version of the [[NuGet package]].
+
+I'm currently working on the Invoke-Release function, which will be part of the PostTest script.
 
 ## Roadmap
 I already have a lot of the scripts and functions working, but it's all still a bit R&D-ish. I will bring in each function and script, one at a time, with documentation and unit tests.
