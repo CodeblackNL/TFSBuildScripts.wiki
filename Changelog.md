@@ -1,3 +1,6 @@
+#### 1.3.2
+* Fix Invoke-SonarRunner: actually use the SonarPropertiesFileName parameter
+
 #### 1.3.1
 * Fix Update-Version: allow an explicit version to use symbols and reference the version in the build-number
 
