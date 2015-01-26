@@ -26,3 +26,4 @@
 * [[Get-Build]]
 * [[New-NuGetPackage]]
 * [[Push-NuGetPackage]]
+* [[Invoke-Release]]
