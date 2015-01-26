@@ -1,3 +1,6 @@
+#### 1.4.0
+* Add Invoke-Release; to trigger a release in Release Management
+
 #### 1.3.2
 * Fix Invoke-SonarRunner: actually use the SonarPropertiesFileName parameter
 
