@@ -35,8 +35,11 @@ Specifies the package-source to push the package(s) to.
 ### ApiKey
 Specifies the API-key to use when pushing the package(s).
 
+### Package
+Specifies whether the package(s) should be created. If creating package(s) is disabled, pushing will be skipped.
+
 ### Push
-Specifies whether the package(s) should be pushed.
+Specifies whether the package(s) should be pushed. Creating package(s) must be enabled for the package(s) to be pushed.
 
 ### Disabled
 Specifies that no changes should be made.
