@@ -1,8 +1,8 @@
-This is a [script](https://github.com/CodeblackNL/TFSBuildScripts/blob/master/src/PreBuild.ps1) that is to be used as the pre-build script in a build-workflow. It uses the [[Update-Version]] function to update the version-attributes in the source-code.
+This is a [script](https://github.com/CodeblackNL/TFSBuildScripts/blob/master/src/PreBuild.ps1) that is to be used as the pre-build script in a build-workflow. It uses the [[Update-Version|XAML Update-Version]] function to update the version-attributes in the source-code.
 
-Select this script as the 'Pre-build script path' process parameter. It is in the 'Advanced' sub-section of the 'Build' section, which is collapsed by default. The actual path depends on how you [[installed|Installation]] the scripts into your version-control.
+Select this script as the 'Pre-build script path' process parameter. It is in the 'Advanced' sub-section of the 'Build' section, which is collapsed by default. The actual path depends on how you [[installed|XAML Installation]] the scripts into your version-control.
 
-The parameters for the script are provided as the 'Pre-build script arguments' process parameter. See the description of the [[Update-Version]] function to see what parameters are available. The SourcesDirectory and BuildNumber parameters for the function are provided by this script and taken from the build-environment; they cannot be provided to this script. The other parameters are passed to the [[Update-Version]] function.
+The parameters for the script are provided as the 'Pre-build script arguments' process parameter. See the description of the [[Update-Version|XAML Update-Version]] function to see what parameters are available. The SourcesDirectory and BuildNumber parameters for the function are provided by this script and taken from the build-environment; they cannot be provided to this script. The other parameters are passed to the [[Update-Version|XAML Update-Version]] function.
 
 The image below shows an example of an explicitly provided version and patterns for each attribute. Note that the patterns for the file- and product-version are the same as the default values.
 
