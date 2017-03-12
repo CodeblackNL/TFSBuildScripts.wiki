@@ -6,7 +6,7 @@ The parameters for the script are provided as the 'Post-build script arguments' 
 
 The image below shows an example of explicitly provided parameters. (This is a build-definition for a Git-repository.)
 
-![PostBuild-scripts in build-definition](https://github.com/CodeblackNL/TFSBuildScripts/wiki/images/ProcessBuildAdvancedPost.png)
+![PostBuild-script in build-definition](https://github.com/CodeblackNL/TFSBuildScripts/wiki/images/ProcessBuildAdvancedPost.png)
 
 ## Parameters
 

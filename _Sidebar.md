@@ -16,6 +16,7 @@
 
 * [[PreBuild script]]
 * [[PostBuild script]]
+* [[PostTest script]]
 
 ## Functions
 
@@ -25,3 +26,4 @@
 * [[Get-Build]]
 * [[New-NuGetPackage]]
 * [[Push-NuGetPackage]]
+* [[Invoke-Release]]

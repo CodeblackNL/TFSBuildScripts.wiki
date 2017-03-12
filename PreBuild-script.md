@@ -6,7 +6,7 @@ The parameters for the script are provided as the 'Pre-build script arguments' p
 
 The image below shows an example of an explicitly provided version and patterns for each attribute. Note that the patterns for the file- and product-version are the same as the default values.
 
-![PreBuild-scripts in build-definition](https://github.com/CodeblackNL/TFSBuildScripts/wiki/images/ProcessBuildAdvanced.png)
+![PreBuild-script in build-definition](https://github.com/CodeblackNL/TFSBuildScripts/wiki/images/ProcessBuildAdvanced.png)
 
 ## Parameters
 
