@@ -3,7 +3,7 @@
 * [[Introduction]]
 * [[Changelog]]
 
-## [[XAML TFSBuildScripts|Home]]
+## [[XAML TFSBuildScripts|XAML Home]]
 
 * [[Home|XAML Home]]
 * [[Introduction|XAML Introduction]]
