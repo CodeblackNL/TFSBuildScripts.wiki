@@ -1,29 +1,34 @@
 ## [[TFSBuildScripts|Home]]
-
 * [[Home]]
 * [[Introduction]]
 * [[Changelog]]
-* [[Installation]]
-* [[References]]
-* [[NuGet package]]
+
+## [[XAML TFSBuildScripts|Home]]
+
+* [[Home|XAML Home]]
+* [[Introduction|XAML Introduction]]
+* [[Changelog]]
+* [[Installation|XAML Installation]]
+* [[References|XAML References]]
+* [[NuGet package|XAML NuGet package]]
 
 ## Workflows
 
-* [[Default workflow]]
-* [[Default workflow scripts]]
+* [[Default workflow|XAML Default workflow]]
+* [[Default workflow scripts|XAML Default workflow scripts]]
 
 ## Scripts
 
-* [[PreBuild script]]
-* [[PostBuild script]]
-* [[PostTest script]]
+* [[PreBuild script|XAML PreBuild script]]
+* [[PostBuild script|XAML PostBuild script]]
+* [[PostTest script|XAML PostTest script]]
 
 ## Functions
 
-* [[Update-Version]]
-* [[Invoke-SonarRunner]]
-* [[Remove-BOM]]
-* [[Get-Build]]
-* [[New-NuGetPackage]]
-* [[Push-NuGetPackage]]
-* [[Invoke-Release]]
+* [[Update-Version|XAML Update-Version]]
+* [[Invoke-SonarRunner|XAML Invoke-SonarRunner]]
+* [[Remove-BOM|XAML Remove-BOM]]
+* [[Get-Build|XAML Get-Build]]
+* [[New-NuGetPackage|XAML New-NuGetPackage]]
+* [[Push-NuGetPackage|XAML Push-NuGetPackage]]
+* [[Invoke-Release|XAML Invoke-Release]]
