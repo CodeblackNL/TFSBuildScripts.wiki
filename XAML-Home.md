@@ -1,14 +1,14 @@
 # TFSBuildScripts
 This project provides PowerShell scripts that can be used to extend TFS Build Workflows.
 
-To learn the background of this project, read the [[Introduction]]. To learn how to get started with the scripts, read the [[Installation]] instructions.
+To learn the background of this project, read the [[Introduction|XAML Introduction]]. To learn how to get started with the scripts, read the [[Installation|XAML Installation]] instructions.
 
 ## Status
-The [[Update-Version]] and [[Invoke-SonarRunner]] functions are done, as well as the [[PreBuild|PreBuild script]] and [[PostBuild|PostBuild script]] build-scripts. Also, the [[NuGet package]] is available.
+The [[Update-Version|XAML Update-Version]] and [[Invoke-SonarRunner|XAML Invoke-SonarRunner]] functions are done, as well as the [[PreBuild|XAML PreBuild script]] and [[PostBuild|XAML PostBuild script]] build-scripts. Also, the [[NuGet package|XAML NuGet package]] is available.
 
-I also added the [[New-NuGetPackage]], [[Push-NuGetPackage]] & [[Invoke-Release]] functions and the [[PostTest|PostTest script]] build-script.
+I also added the [[New-NuGetPackage|XAML New-NuGetPackage]], [[Push-NuGetPackage|XAML Push-NuGetPackage]] & [[Invoke-Release|XAML Invoke-Release]] functions and the [[PostTest|XAML PostTest script]] build-script.
 
-This is all available in the latest version (v1.4.0) of the [[NuGet package]].
+This is all available in the latest version (v1.5.0) of the [[NuGet package|XAML NuGet package]].
 
 ## Roadmap
 I already have a lot of the scripts and functions working, but it's all still a bit R&D-ish. I will bring in each function and script, one at a time, with documentation and unit tests.
