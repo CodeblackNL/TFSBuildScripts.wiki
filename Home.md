@@ -6,7 +6,7 @@ The project started with multiple scripts for extending the TFS XAML Builds, inc
 ## Status
 This project now only includes the [[Update-Version]] script. You can add it to your solution by adding the [Update-Version.ps1](https://github.com/CodeblackNL/TFSBuildScripts/blob/master/src/Update-Version.ps1) script manually.
 
-The [NuGet package](https://www.nuget.org/packages/TFSBuildScripts/2.0.0-ci0011) is still available. Version 2.0.0 and upwards only contains the Update-Version script. The latest version for XAML Builds is [1.5.0](https://www.nuget.org/packages/TFSBuildScripts/1.5.0).
+The [NuGet package](https://www.nuget.org/packages/TFSBuildScripts) is still available. Version 2.0.0 and upwards only contains the Update-Version script. The latest version for XAML Builds is [1.5.0](https://www.nuget.org/packages/TFSBuildScripts/1.5.0).
 
 ## Usage
 The Update-Version script takes a version and applies it to version-attributes in C#, VB.NET, F# and C++.
