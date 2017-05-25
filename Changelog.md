@@ -1,3 +1,6 @@
+#### 1.5.0
+* Add versioning of dependencies in nuspec-files
+
 #### 1.4.0
 * Add Invoke-Release; to trigger a release in Release Management
 
