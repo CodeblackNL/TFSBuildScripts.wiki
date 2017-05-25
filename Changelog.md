@@ -1,3 +1,6 @@
+#### 2.0.0
+* Updated for task-based builds
+
 #### 1.5.0
 * Add versioning of dependencies in nuspec-files
 
