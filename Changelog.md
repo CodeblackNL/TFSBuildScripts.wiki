@@ -1,3 +1,6 @@
+#### 2.1.0
+* Change default format for .NET, when SemVer is provided, to '#.#.#.B'
+
 #### 2.0.0
 * Updated for task-based builds
 
