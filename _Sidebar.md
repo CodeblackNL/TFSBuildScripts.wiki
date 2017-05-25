@@ -1,6 +1,6 @@
 ## [[TFSBuildScripts|Home]]
 * [[Home]]
-* [[Introduction]]
+* [[Update-Version]]
 * [[Changelog]]
 
 ## [[XAML TFSBuildScripts|XAML Home]]
