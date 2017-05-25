@@ -30,6 +30,7 @@ Examples:
 In case the version is not specified, the version is retrieved from the build-number, by looking for a .Net (0.0.0.0) or [SemVer](http://semver.org) pattern. Read [this MSDN article](http://msdn.microsoft.com/en-us/library/hh190719.aspx) to learn about how to specify the build-number-format.
 
 Examples:
+* $(BuildDefinitionName)_$(Version)-ci+$(Rev:rrrr) requires the Version variable to be defined in the build-definition; each time the Version variable is changed, the revision number will restart at 1
 * $(BuildDefinitionName)_$(Year:yyyy).$(Month).$(DayOfMonth)$(Rev:.r): will, for the 2nd build on November 8, 2014, result in build-number "HelloWorld_2014.11.8.2"; this version would then be "2014.11.8.2"
 * $(BuildDefinitionName)_1.0.$(Year:yy)$(DayOfYear)$(Rev:.r): will, for the 2nd build on November 8, 2014, result in build-number "HelloWorld_1.0.14312.2"; this version would then be "1.0.14312.2"
 * $(BuildDefinitionName)_2.1.4-ci+$(Year:yy)$(DayOfYear)$(Rev:.r): will, for the 2nd build on November 8, 2014, result in build-number "HelloWorld_2.1.4-ci+14312.02"; this version would then be "2.1.4-ci+14312.02"
