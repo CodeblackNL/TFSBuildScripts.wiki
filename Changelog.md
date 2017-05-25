@@ -1,3 +1,6 @@
+#### 2.1.1
+* Add script for promoting the package on nuget.org.
+
 #### 2.1.0
 * Change default format for .NET, when SemVer is provided, to '#.#.#.B'
 
